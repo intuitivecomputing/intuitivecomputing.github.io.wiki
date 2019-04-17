@@ -1,5 +1,5 @@
 # [Home](Home)
-# [Projects](Projects)
+
 # [Administration](Home#administration)
 * [Lab Member Contact Information](Home#lab-member-contact-information)
 * [Lab Member Schedules](Home#lab-member-schedules)
@@ -7,6 +7,9 @@
 * [UR5 Tutorial](UR5%20Tutorial)
 * [RealSense Tutorial](RealSense%20Tutorial)
 * [Docker Tutorial](Docker)
+
+# [Projects](Projects)
+* [PATI](Projects#PATI)
 
 # Hardwares
 * [RealSense Cameras](RealSense%20Cameras)
