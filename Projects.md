@@ -1,2 +1,1 @@
-# Projects
 * \[[pdf](https://dl.acm.org/citation.cfm?id=3302326)\]\[[website](http://intuitivecomputing.github.io/PATI)\] Gao, Yuxiang, and Huang, Chien-Ming. "PATI: a projection-based augmented table-top interface for robot programming." Proceedings of the 24th International Conference on Intelligent User Interfaces. ACM, 2019.
