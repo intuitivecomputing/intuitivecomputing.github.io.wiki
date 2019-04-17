@@ -1,3 +1,4 @@
+# RealSense Cameras
 Our lab has six RealSense cameras: one D435, three D345i's and two D415's. Below is a table containing the information associated with each of these cameras. Please refer to the label on the back of the camera to obtain its ID.
 
 | ID | Type | Serial Number | Alias | Notes |
