@@ -1,5 +1,5 @@
-# Home
-[Home](Home)
+# [Home](Home)
+# [Projects](Projects)
 
 # Demos and Tutorials
 * [UR5 Tutorial](UR5%20Tutorial)
