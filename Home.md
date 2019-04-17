@@ -33,11 +33,11 @@ This is a public wiki for members of the Intuitive Computing Laboratory.
 
 ## Demos and Tutorials
 
-[UR-5 and Force Torque Sensor](ur5.md)
+[UR-5 and Force Torque Sensor](UR5 Tutorial)
 
-[RealSense Cameras](realsense.md)
+[RealSense Cameras](Realsense Tutorial)
 
-[Use docker for development and test](docker.md)
+[Use docker for development and test](About Docker)
 
 
 ## Hardware
