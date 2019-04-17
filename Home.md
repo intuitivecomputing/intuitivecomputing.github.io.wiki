@@ -1,15 +1,6 @@
 # Intuitive Computing Laboratory @ Johns Hopkins University
 
-This is a public wiki for members of the Intuitive Computing Laboratory.
-## Contents
-  - [Administration](#administration)
-    - [Lab Member Contact Information](#lab-member-contact-information)
-    - [Lab Member Schedules](#lab-member-schedules)
-  - [Demos and Tutorials](#demos-and-tutorials)
-  - [Hardware](#hardware)
-  - [Onboarding for New Lab Members](#onboarding-for-new-lab-members)
-  - [Projects](#projects)
-  - [Software](#software)
+This is a public wiki for members of the Intuitive Computing Laboratory
 
 ## Administration
 ### Lab Member Contact Information 
