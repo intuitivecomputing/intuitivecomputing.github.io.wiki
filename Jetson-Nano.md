@@ -2,7 +2,7 @@
 Refer to [this github comment](https://github.com/IntelRealSense/librealsense/issues/3759#issuecomment-485263506):
 
 > Package dependencies: `libhidapi-libusb0 libturbojpeg libncurses5`
-> 1. Go to the L4T download page and download the "BSP Sources" for the Nano.
+> 1. Go to the L4T download page and download the [BSP Sources](https://developer.nvidia.com/embedded/dlc/l4t-sources-32-1-jetson-nano) for the Nano.
 > 2. Untar the sources with `sudo tar -vxjf [name of downloaded file`
 > 3. `cd public_sources` then `tar -vxjf kernel_src.tbz2`
 > 4. `cd kernel/kernel4.9` and `zcat /proc/config.gz > .config` and `cp /lib/firmware/tegra21x_xusb_firmware ./firmware/`
