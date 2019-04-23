@@ -7,6 +7,7 @@
 * [UR5 Tutorial](UR5%20Tutorial)
 * [RealSense Tutorial](RealSense%20Tutorial)
 * [Docker Tutorial](Docker)
+* [Jetson Nano](Jetson%20Nano)
 
 # [Projects](Projects)
 * [PATI](Projects#PATI)
