@@ -1,8 +1,7 @@
 # RealSense Setup
 Refer to [this github comment](https://github.com/IntelRealSense/librealsense/issues/3759#issuecomment-485263506):
 
-> Package dependencies: libhidapi-libusb0 libturbojpeg libncurses5
-
+> Package dependencies: `libhidapi-libusb0 libturbojpeg libncurses5`
 > 1. Go to the L4T download page and download the "BSP Sources" for the Nano.
 > 2. Untar the sources with `sudo tar -vxjf [name of downloaded file`
 > 3. `cd public_sources` then `tar -vxjf kernel_src.tbz2`
