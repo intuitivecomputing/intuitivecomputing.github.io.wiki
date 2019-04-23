@@ -1,5 +1,6 @@
 # RealSense Setup
-Refer to [this github comment](https://github.com/IntelRealSense/librealsense/issues/3759#issuecomment-485263506):
+Jetson Nano originally has some problem recognizing hid devices on RealSense, we need to rebuild the kernel to enable this.
+Refer to [this github comment](https://github.com/IntelRealSense/librealsense/issues/3759#issuecomment-485263506) and [the official L4T guide](https://docs.nvidia.com/jetson/l4t/index.html#page/Tegra%2520Linux%2520Driver%2520Package%2520Development%2520Guide%2Fdebugging_kgdb.html):
 
 > Package dependencies: `libhidapi-libusb0 libturbojpeg libncurses5`
 > 1. Go to the L4T download page and download the [BSP Sources](https://developer.nvidia.com/embedded/dlc/l4t-sources-32-1-jetson-nano) for the Nano.
