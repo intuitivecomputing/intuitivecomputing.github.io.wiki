@@ -10,7 +10,7 @@ This is a public wiki for members of the Intuitive Computing Laboratory
 | [Dr. Chien-Ming Huang](https://www.cs.jhu.edu/~cmhuang/)  | cmhuang[at]cs[dot]jhu[dot]edu  | [cmhuang](https://github.com/cmhuang)  |
 | [Gopika Ajaykumar](http://www.cs.jhu.edu/~gopika/)  | gopika[at]cs[dot]jhu[dot]edu  | [gopikaajaykumar](https://github.com/gopikaajaykumar)  |
 | Ji Han  | jhan53[at]jhu[dot]edu  | [j5207](https://github.com/j5207)  |
-| Yuxiang Gao  | ygao73[at]jhu[dot]edu | [DavidGogh](https://github.com/yuxiang-gao)  |
+| Yuxiang Gao  | ygao73[at]jhu[dot]edu | [yuxiang-gao](https://github.com/yuxiang-gao)  |
 | Amrita Krishnaraj | akrishn9[at]jhu[dot]edu | [akrishn9](https://github.com/akrishn9) |
 | Yeping Wang | wyeping1[at]jhu[dot]edu | [yepw](https://github.com/yepw?tab=repositories) |
 
