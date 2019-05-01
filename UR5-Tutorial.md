@@ -1,8 +1,10 @@
+# INFO
+ip: 192.168.1.106
 # To use UR5 without ROS:
 Refer to the python-only UR5 control library [python-urx](https://github.com/intuitivecomputing/python-urx.git) repo.
 
-# UR5 Tutorial:
 
+# icl_phri_ur5 package
 ## Bring up the robot:
 
 `roslaunch icl_phri_ur5_gripper_bringup ur5_bringup.launch with_gripper:=true limited:=true robot_ip:=192.168.1.129`
