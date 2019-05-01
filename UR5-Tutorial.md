@@ -1,5 +1,5 @@
 # To use UR5 without ROS:
-Refer to the [python-urx](https://github.com/intuitivecomputing/python-urx.git) repo.
+Refer to the python-only UR5 control library [python-urx](https://github.com/intuitivecomputing/python-urx.git) repo.
 
 # UR5 Tutorial:
 
