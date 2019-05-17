@@ -15,13 +15,7 @@ This is a public wiki for members of the Intuitive Computing Laboratory
 | Yeping Wang | wyeping1[at]jhu[dot]edu | [yepw](https://github.com/yepw?tab=repositories) |
 
 ### Lab Member Schedules
-
-**Spring 2019 Availability**
-
-|    Member     | M | T | W | TH | F | Additional Notes | Last Updated |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Gopika | 10:00 AM - 6:00 PM | 10:00 AM - 3:00 PM, 4:30 - 6:00 PM | 10:00 AM - 6:00 PM | 10:00 AM - 3:00 PM, 4:30 - 6:00 PM | 10:00 AM - 6:00 PM | S: 10:00 AM - 6:00 PM | 02/22/19 |
-
+Summer 2019 schedules to be added soon
 
 ## Onboarding for New Lab Members
 To be added
