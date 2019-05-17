@@ -3,7 +3,7 @@ Our lab has six RealSense cameras: one D435, three D345i's and two D415's. Below
 
 | ID | Type | Serial Number | Alias | Notes |
 | -- | ----- | ------------- | ----- | ------------------------------------------------- |
-| 1 | D435 | 750612071028 | cam_1 | This camera is currently checked out by an HRI team.
+| 1 | D435 | 750612071028 | cam_1 | 
 | 2 | D435i | 843112073431 | cam_2 | This one is checked out by Yuxiang.
 | 3 | D435i | 841512070749 | cam_3 |
 | 4 | D435i | 841512070892 | cam_4 |
