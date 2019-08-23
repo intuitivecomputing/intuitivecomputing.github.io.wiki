@@ -15,7 +15,7 @@ This is a public wiki for members of the Intuitive Computing Laboratory
 | Yeping Wang | wyeping1[at]jhu[dot]edu | [yepw](https://github.com/yepw?tab=repositories) |
 
 ### Conference Deadlines
-!(link)[http://yuxiang-gao.github.io/robotics-deadlines]
+[Conference Deadlines Countdown](http://yuxiang-gao.github.io/robotics-deadlines)
 ### Lab Member Schedules
 Summer 2019 schedules to be added soon
 
