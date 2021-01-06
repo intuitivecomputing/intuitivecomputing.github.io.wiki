@@ -12,5 +12,5 @@
 # [Projects](Projects)
 * [PATI](Projects#PATI)
 
-# [Hardwares](Hardwares)
-* [RealSense Cameras](Hardwares#RealSense%20Cameras)
+# [Hardware](Hardware)
+* [RealSense Cameras](Hardware#RealSense%20Cameras)
