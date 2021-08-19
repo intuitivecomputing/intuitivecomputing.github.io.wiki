@@ -14,11 +14,5 @@ This is a public wiki for members of the Intuitive Computing Laboratory
 ### Conference Deadlines
 [Conference Deadlines Countdown](http://yuxiang-gao.github.io/robotics-deadlines)
 
-### Lab Member Schedules
-Spring 2021 schedules to be added soon
-
-## Onboarding for New Lab Members
-To be added
-
 ## Software
 To be added
